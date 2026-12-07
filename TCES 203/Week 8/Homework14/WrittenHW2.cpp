@@ -14,3 +14,4 @@ int main(){
     }
     cout << "Sum was incremented " << sum << " times.\n";
 }
+
